@@ -1,6 +1,6 @@
 # Privacy Policy for Georaffe
 
-**Effective date: November 22, 2026**
+**Effective date: December 17, 2026**
 
 Georaffe is a geography learning and quiz app. It stores your profile, preferences, and learning progress on your device and uses Google AdMob to display advertisements. This policy explains how information is handled when you use the app.
 
@@ -38,11 +38,19 @@ For more information, see:
 - [How Google uses information from apps that use its services](https://policies.google.com/technologies/partner-sites)
 - [Google Mobile Ads SDK data disclosures](https://developers.google.com/admob/ios/privacy/data-disclosure)
 
+## App Install Measurement
+
+Versions of Georaffe with install measurement enabled use Google Analytics for Firebase to measure first launches and other automatic app events, such as sessions and updates. Google may process app activity, app and device information, approximate location, and an app-instance identifier for analytics and to measure Google Ads campaigns. Quiz answers, scores, and profile details stay on your device.
+
+When a Google consent message offers an analytics storage choice, the app uses that choice. When analytics storage is denied, Google may receive limited measurement signals without storing an analytics identifier on your device.
+
+See [Google Analytics for Firebase data collection](https://support.google.com/firebase/answer/6318039) for more information.
+
 ## Consent and Privacy Choices
 
 Where required, Georaffe uses Google’s UMP service to present privacy messages and collect advertising consent or opt-out choices before requesting advertisements.
 
-When Google indicates that a privacy options entry point is required, a **Privacy choices** button appears in your profile. You can use it to review or change your advertising privacy choices.
+When Google indicates that a privacy options entry point is required, a **Privacy choices** button appears in your profile. You can use it to review or change the advertising and analytics choices offered by Google.
 
 Declining consent to personalized advertising does not necessarily remove all advertisements. Eligible advertisements may still be available depending on your choices and the applicable advertising settings.
 
@@ -54,7 +62,7 @@ Georaffe does not request access to your device’s location services, contacts,
 
 The developer does not sell or rent your locally stored profile or learning progress.
 
-Advertising-related information may be processed by Google and its advertising partners as described above and in their privacy notices.
+Google and its advertising partners may process advertising-related information as described above and in their privacy notices. Google also processes the app install measurement information described above.
 
 Apple may separately process information when you download, update, purchase, or back up the app. Apple’s processing is governed by [Apple’s Privacy Policy](https://www.apple.com/legal/privacy/).
 
